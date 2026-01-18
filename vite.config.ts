@@ -4,6 +4,8 @@ import topLevelAwait from 'vite-plugin-top-level-await'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // 本番環境では /mojimv パスで公開
+  base: process.env.VITE_BASE_URL || '/',
   plugins: [
     react(),
     topLevelAwait({
