@@ -284,6 +284,7 @@ function createTextElement(
     text,
     startTime,
     endTime,
+    track: 0,
     style: { ...style },
     position,
     animation,

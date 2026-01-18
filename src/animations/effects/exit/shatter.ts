@@ -41,7 +41,8 @@ function generateFragments(
       const dirY = row - centerRow;
 
       // 距離に応じた基本力 + ランダム性
-      const distance = Math.sqrt(dirX * dirX + dirY * dirY) + 0.5;
+      const _distance = Math.sqrt(dirX * dirX + dirY * dirY) + 0.5;
+      void _distance; // 将来の拡張用に保持
       const angle = Math.atan2(dirY, dirX) + (random() - 0.5) * 0.5;
       const force = explosionForce * (0.7 + random() * 0.6);
 

@@ -73,7 +73,7 @@ export function Timeline() {
 
         {/* スナップトグル */}
         <Button
-          variant={isSnapEnabled ? 'secondary' : 'ghost'}
+          variant={isSnapEnabled ? 'primary' : 'ghost'}
           size="sm"
           onClick={toggleSnap}
           title={isSnapEnabled ? 'スナップ ON' : 'スナップ OFF'}

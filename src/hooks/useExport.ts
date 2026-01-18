@@ -366,7 +366,7 @@ export function useExport(): UseExportReturn {
 
         // Read output file
         const data = ffmpeg.FS('readFile', outputFilename);
-        const videoBlob = new Blob([data.buffer], { type: `video/${options.format}` });
+        const videoBlob = new Blob([data as BlobPart], { type: `video/${options.format}` });
 
         // Download the file
         const filename = options.width && options.height
